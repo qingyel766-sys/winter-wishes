@@ -1,0 +1,9 @@
+MediaPipe Hands 0.4.1675469240, including the MediaPipe hand landmark and palm detection models.
+Copyright The MediaPipe Authors. Licensed under Apache License 2.0.
+https://github.com/google-ai-edge/mediapipe
+
+TensorFlow Lite Web API runtime from @tensorflow/tfjs-tflite 0.0.1-alpha.10.
+Copyright Google LLC and contributors. Licensed under Apache License 2.0.
+https://github.com/tensorflow/tfjs
+
+The license is reproduced in Apache-2.0.txt.
